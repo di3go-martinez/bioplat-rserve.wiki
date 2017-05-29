@@ -4,7 +4,7 @@ Rserve corre como un container Docker. Con lo que se puede interactuar mediante 
 
   lista los containers que están corriendo y puertos que tiene asignados
 
-- docker logs -f <continer-id>
+- docker logs -f \<continer-id\>
   
   Ver el log actual de Tomcat
 
